@@ -6,3 +6,5 @@ This is the Architecture Diagram for the system:
 
 We document our Scrum processes and meetings thoroughly, with Sprint 2 Stand-Up Meeting Notes and the Sprint 2 Retrospective available in [this Google Sheet](link). 
 Additionally, each team member contributes individual reflections, with our Sprint 2 Retrospective privately shared with SwEnt staff and accessible through [this link](link).
+
+For design and UI/UX considerations, our Figma Wireframes and Mockups are available [here](link).
