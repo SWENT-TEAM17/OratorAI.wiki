@@ -9,3 +9,5 @@ Additionally, each team member contributes individual reflections, with our Spri
 NB: Each sheet in the file is linked to a group member
 
 For design and UI/UX considerations, our Figma Wireframes and Mockups are available [here](https://www.figma.com/design/OvKRhZaDIyr1hJv4Nmcsks/swent?version-id=6879368947&node-id=0-1&node-type=canvas&t=iGtvxkubk3lcRE8h-0).
+
+This is the link for the [link](https://drive.google.com/file/d/1lknvFBnG7pjGjt_Rn9-6FRu7JyY0JZmt/view?usp=drive_links).
