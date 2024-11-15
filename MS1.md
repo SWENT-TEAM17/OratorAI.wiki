@@ -1,4 +1,4 @@
-Our project follows an agile Scrum process, with all relevant documentation accessible through this wiki. 
+Our project follows an agile Scrum process, with all relevant documentation accessible on this [shared Google Drive](https://docs.google.com/spreadsheets/d/1DD8w4yPjLMkbELFlrNbl6y0iSyJa1ylWd-wFwrmhC7Q/edit?usp=drive_link). 
 This is the Architecture Diagram for the system:
 
 ![IMG_0014(1)](https://github.com/user-attachments/assets/b2dda02b-3338-43e1-890b-f22dd9b7dda9)
